@@ -37,4 +37,4 @@ The order is: name, note, pack size, price in rupees, Urdu name, Urdu note. Chan
 
 ## Photos
 
-The photos come from the [WordPress Photo Directory](https://wordpress.org/photos/) under the CC0 licence, which allows free commercial use.
+`seeds.jpg` and `chilli.jpg` come from the [WordPress Photo Directory](https://wordpress.org/photos/) under the CC0 licence, which allows free commercial use. The other crop photos were supplied by the company.
