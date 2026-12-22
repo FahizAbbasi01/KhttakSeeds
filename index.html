@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Khattak Seeds website</title>
+<meta name="claude:search" content="Website and online price list for Khattak Seeds, a vegetable seed importer and exporter. Visitors browse seed varieties by crop with photos, packs and prices in rupees, search, build an order and send it on WhatsApp. Switches between English and Urdu. Also has terms, contacts and address. Purple, green and white shop catalogue.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Noto+Nastaliq+Urdu:wght@600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#260d2a);--ink:light-dark(#2a1a2c,#f6ecf7);--brand:light-dark(#7a2673,#efb9e8);--leaf:light-dark(#47700a,#c5e065);--line:light-dark(#dccbdd,#553059);--tint:light-dark(#f4ebf4,#3a1740);--card:light-dark(#fff,#2b1030);--soft:light-dark(#66506a,#cdb6d1);--band:light-dark(#54205a,#3d1643)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 'Source Sans 3','Segoe UI',sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Baloo 2','Trebuchet MS',sans-serif;font-weight:800;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,36px)}
+p{margin:0}
+.in{max-width:1120px;margin:auto;padding:clamp(40px,6vw,72px) clamp(20px,5vw,56px)}
+a,button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #8fc020;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:8px;border:0;font-weight:600;text-decoration:none;cursor:pointer;text-align:center}
+.lime{background:#8fc020;color:#260d2a}.lime:hover{background:#a4d432}
+.edge{background:none;border:2px solid currentColor}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
+/* moving text: everything is readable without it, and it stops for people who ask for less motion */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.say h1 .rot{display:flex;align-items:center;gap:.22em;width:max-content;max-width:100%;height:1.36em;margin:0 0 .14em -.1em;padding-inline:.12em .42em;border-radius:.68em;background:#8fc020;color:#260d2a;white-space:nowrap}
+.rot img{width:1.12em;height:1.12em;border-radius:50%;object-fit:cover;flex:none}
+.rot b{font-weight:800}
+.rot i{display:inline-block;font-style:normal;white-space:pre;transform-origin:50% 90%}
+.rot.go i{animation:sprout .55s cubic-bezier(.3,1.7,.5,1) backwards;animation-delay:calc(var(--n)*45ms)}
+.rot.go img{animation:roll .6s cubic-bezier(.3,1.5,.5,1)}
+.rot.bye b{opacity:0;transform:translateY(-.4em);transition:.22s}
+.say .tag,.say .what,.say .acts{animation:rise .6s .25s cubic-bezier(.2,.8,.3,1) backwards}
+.say .what{animation-delay:.4s}.say .acts{animation-delay:.55s}
+.how li{animation:rise .5s calc(.7s + var(--n)*.25s) backwards}
+.how li i{animation:pop 6s calc(1.6s + var(--n)*.7s) 5}
+h2{width:fit-content;max-width:100%}
+h2::after{content:"";display:block;width:100%;max-width:150px;height:6px;margin-top:8px;border-radius:3px;background:#8fc020;transform-origin:0 50%}
+[dir=rtl] h2::after{transform-origin:100% 50%}
+.reach h2::after{background:#54205a}dialog h2::after,summary h2::after{display:none}
+h2.seen{animation:rise .6s cubic-bezier(.2,.8,.3,1)}h2.seen::after{animation:draw .8s .25s cubic-bezier(.2,.8,.3,1) backwards}
+#tiles.seen b{animation:rise .5s calc(var(--n)*70ms) backwards}
+.crop.seen h3{animation:sprout .6s cubic-bezier(.3,1.6,.5,1);transform-origin:0 90%}
+.crop.seen .rs{animation:rise .45s .15s backwards}
+.bump{display:inline-block;animation:bump .4s}
+@keyframes sprout{from{transform:translateY(.35em) scale(.6,0);opacity:0}}
+@keyframes roll{from{transform:scale(0) rotate(-160deg)}}
+@keyframes rise{from{transform:translateY(16px);opacity:0}}
+@keyframes draw{from{transform:scaleX(0)}}
+@keyframes pop{0%,10%,100%{transform:none}5%{transform:scale(1.25) rotate(-8deg)}}
+@keyframes bump{40%{transform:scale(1.22)}}
+[lang=ur] .say h1 .rot{height:1.62em;border-radius:.81em;padding-inline:.16em .5em;margin:0 -.1em .1em 0}
+[lang=ur] .rot b{font-size:.8em;line-height:2;position:relative;top:-.16em}[lang=ur] .rot img{width:1.3em;height:1.3em}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--bg);border-bottom:1px solid var(--line)}
+.top div{max-width:1120px;margin:auto;padding:6px clamp(20px,5vw,56px);display:flex;align-items:center;gap:4px 24px}
+.top .mark{width:44px;height:44px;display:block}
+.top a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+.top button{min-height:44px;padding:0 16px;border:2px solid var(--brand);border-radius:8px;background:none;color:var(--brand);font-weight:600;cursor:pointer}.top button[lang=ur]{font-family:'Noto Nastaliq Urdu',serif;line-height:2}.top button:hover{background:#8fc020;color:#260d2a}
+.top a:hover{color:var(--leaf)}
+.top a:first-child{margin-right:auto;gap:10px;font:600 21px/1 'Source Serif 4',Georgia,serif;color:var(--brand)}
+@media(max-width:480px){.top div{gap:16px}.top a:not(:first-child){display:none}}
+</style>
+<nav class="top" id="top"><div><a href="#top"><svg class="mark" role="img" aria-label="Khattak Seeds logo" viewBox="16 20 1288 1288">
+<defs><clipPath id="kg"><path d="M585 42C500 100 468 170 468 250C468 430 650 640 650 900C650 1040 600 1170 512 1270A626 626 0 0 1 585 42Z"/></clipPath><clipPath id="kp"><path d="M645 38C560 100 528 170 528 250C528 430 755 640 755 900C755 1050 700 1180 595 1285A626 626 0 1 0 645 38Z"/></clipPath></defs>
+<circle cx="656" cy="662" r="640" fill="#fff"/>
+<g clip-path="url(#kg)"><path fill="#9bc229" d="M0 0H1320V1320H0Z"/><path fill="#7cb71d" d="M0 690Q656 1075 1320 690V1320H0Z"/></g>
+<g clip-path="url(#kp)"><path fill="#952f85" d="M0 0H1320V1320H0Z"/><path fill="#5d2360" d="M0 690Q656 1075 1320 690V1320H0Z"/></g>
+<g fill="#fff"><circle cx="722" cy="92" r="37"/><circle cx="657" cy="185" r="53"/><circle cx="643" cy="340" r="77"/><circle cx="772" cy="518" r="89"/><circle cx="900" cy="710" r="83"/><circle cx="911" cy="910" r="74"/><circle cx="861" cy="1066" r="59"/><circle cx="787" cy="1180" r="51"/><circle cx="705" cy="1246" r="32"/></g>
+</svg><span class="nm">Khattak Seeds</span></a><a href="#prices">Prices</a><a class="tm" href="#terms">Terms</a><a href="#people">Contact</a><button id="lang" type="button" lang="ur">اردو</button></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:460px}
+.say{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:40px 0 40px max(28px,calc((100vw - 1120px)/2 + 56px))}
+.say h1{font-size:clamp(38px,4.6vw,56px);color:var(--brand);letter-spacing:-.01em}
+.say .tag{font-size:22px;margin-top:8px}
+.say .ur{font-family:'Noto Nastaliq Urdu',serif;font-weight:600;font-size:21px;line-height:2.3;color:var(--brand);margin-top:14px}
+.say .what{color:var(--leaf);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.pic{position:relative;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.pic svg{position:absolute;left:-1px;top:0;height:100%;width:auto}
+.pic .flat{display:none}
+@media(max-width:640px){
+.hero{grid-template-columns:minmax(0,1fr);min-height:0}
+.pic{order:-1;height:min(104vw,480px)}
+.pic img{height:88%}
+.pic .tall{display:none}
+.pic .flat{display:block;left:0;top:auto;bottom:-1px;width:100%;height:auto}
+.say{padding:4px 20px 44px}
+}
+</style>
+<header class="hero">
+<div class="say">
+<h1><span class="rot" id="rot" aria-hidden="true"><img src="tomato.jpg" alt=""><b>Tomato</b></span><span class="sr">Vegetable</span> <span>seeds and prices</span></h1>
+<p class="tag">Quality Seeds, Better Future</p>
+<p class="what">Vegetable seed importer and exporter<br><span>Akora Khattak, Nowshera</span></p>
+<div class="acts">
+<a class="btn lime" href="#prices">See prices</a>
+<a class="btn edge" href="https://wa.me/923331690903" target="_blank" rel="noopener">WhatsApp us</a>
+</div>
+</div>
+<div class="pic">
+<img src="seeds.jpg" alt="Pumpkin seeds held in an open hand over a green field">
+<svg class="tall" aria-hidden="true" viewBox="460 0 240 600"><g id="wave">
+<path fill="#6a2468" d="M400 -40L671 -40C591 40 571 80 571 135C571 255 696 330 696 440C696 530 651 600 601 640L400 640Z"/>
+<path style="fill:var(--bg)" d="M400 -40L585 -40C505 40 485 80 485 135C485 255 610 330 610 440C610 530 565 600 515 640L400 640Z"/>
+<path fill="none" stroke="#8fc020" stroke-width="9" d="M569 -40C489 40 469 80 469 135C469 255 594 330 594 440C594 530 549 600 499 640"/>
+<g fill="#fff"><circle cx="578" cy="14" r="13"/><circle cx="547" cy="58" r="18"/><circle cx="529" cy="118" r="25"/><circle cx="539" cy="193" r="29"/><circle cx="579" cy="273" r="31"/><circle cx="629" cy="356" r="30"/><circle cx="652" cy="430" r="26"/><circle cx="647" cy="494" r="21"/><circle cx="629" cy="549" r="17"/><circle cx="603" cy="592" r="12"/></g></g></svg>
+<svg class="flat" aria-hidden="true" viewBox="0 0 600 240"><g transform="matrix(0 -1 1 0 0 700)">
+<path fill="#6a2468" d="M400 -40L671 -40C591 40 571 80 571 135C571 255 696 330 696 440C696 530 651 600 601 640L400 640Z"/>
+<path style="fill:var(--bg)" d="M400 -40L585 -40C505 40 485 80 485 135C485 255 610 330 610 440C610 530 565 600 515 640L400 640Z"/>
+<path fill="none" stroke="#8fc020" stroke-width="9" d="M569 -40C489 40 469 80 469 135C469 255 594 330 594 440C594 530 549 600 499 640"/>
+<g fill="#fff"><circle cx="578" cy="14" r="13"/><circle cx="547" cy="58" r="18"/><circle cx="529" cy="118" r="25"/><circle cx="539" cy="193" r="29"/><circle cx="579" cy="273" r="31"/><circle cx="629" cy="356" r="30"/><circle cx="652" cy="430" r="26"/><circle cx="647" cy="494" r="21"/><circle cx="629" cy="549" r="17"/><circle cx="603" cy="592" r="12"/></g></g></svg>
+</div>
+</header>
+
+<style>
+.how{background:#8fc020;color:#260d2a}
+.how ol{list-style:none;max-width:1120px;margin:auto;padding:20px clamp(20px,5vw,56px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 32px}
+.how li{display:flex;gap:14px;align-items:center;font-weight:600;font-size:19px;line-height:1.35}
+.how i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#54205a;color:#fff;font:600 22px "Baloo 2",sans-serif}
+@media(max-width:640px){.how ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how" aria-label="How to order"><ol>
+<li style="--n:0"><i>1</i><span>Tap your crop</span></li>
+<li style="--n:1"><i>2</i><span>Add the seeds you want</span></li>
+<li style="--n:2"><i>3</i><span>Send your order on WhatsApp</span></li>
+</ol></section>
+<style>
+#prices{scroll-margin-top:0}
+#prices .in{padding-bottom:24px}
+.tools{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:end;justify-content:space-between}
+.tools p{margin-top:8px}
+.tools label{font-size:15px;flex:1 1 260px;max-width:380px}
+input{display:block;width:100%;min-height:50px;margin-top:4px;padding:8px 14px;font:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:8px}
+.pick{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--line)}
+.pick div{max-width:1120px;margin:auto;padding:10px 0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.pick button{flex:1 0 82px;border:0;background:none;padding:4px 2px;cursor:pointer;font-size:15px;font-weight:600;line-height:1.3;color:var(--ink)}
+.pick i{display:grid;place-items:center;width:62px;height:62px;margin:0 auto 6px;border-radius:50%;background:#54205a center/cover;color:#fff;font:600 19px 'Baloo 2','Trebuchet MS',sans-serif;outline:3px solid transparent;outline-offset:2px;transition:transform .2s}
+.pick button:hover i{transform:scale(1.07)}
+.pick [aria-pressed=true]{color:var(--brand)}.pick [aria-pressed=true] i{outline-color:#8fc020}
+#list{max-width:1120px;margin:auto;padding:28px clamp(16px,5vw,56px) 64px;display:grid;gap:44px;scroll-margin-top:112px}
+.crop header{position:relative;height:190px;border-radius:10px 10px 0 0;overflow:hidden;background:#54205a;color:#fff}
+.crop header img{position:absolute;inset-block:0;inset-inline-end:0;width:62%;height:100%;object-fit:cover}
+.crop header svg{position:absolute;top:0;inset-inline-start:calc(38% - 2px);height:101%;--bg:#54205a}
+.crop header div{position:absolute;inset-block:0;inset-inline-start:0;width:42%;padding-inline-start:clamp(18px,3vw,32px);display:flex;flex-direction:column;justify-content:center}
+.crop h3{font-size:clamp(25px,4vw,38px)}
+.crop header .u{font:600 20px/2 'Noto Nastaliq Urdu',serif;color:#d3ea86}
+.crop header small{font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:12px;background:var(--tint);border-radius:0 0 10px 10px}
+.item{padding:16px;background:var(--card);border-radius:8px;border:2px solid transparent}
+.item.on{border-color:#8fc020}
+.item b{display:block;font-size:21px;line-height:1.25}
+.item small{display:block;min-height:1.4em;font-size:16px;line-height:1.4;color:var(--soft)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.row .pack{display:block;font-size:16px;line-height:1.5}
+.row .rs{display:block;font-size:25px;line-height:1.25;font-weight:600;color:var(--brand);white-space:nowrap}
+.step{display:flex}
+.step button,li .q button{min-width:48px;min-height:48px;border:0;border-radius:8px;background:#54205a;color:#fff;font:inherit;font-weight:600;font-size:18px;cursor:pointer}
+.step button:hover,li .q button:hover{background:#7a2673}
+.step .add{padding:0 16px;background:#8fc020;color:#260d2a;font-size:17px}.step .add:hover{background:#a4d432}
+output{min-width:38px;align-self:center;text-align:center;font-weight:600;font-size:19px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cards{grid-template-columns:minmax(0,1fr);gap:8px;padding:8px}.crop header{height:140px}}
+.home{max-width:1120px;margin:auto;padding:8px clamp(16px,5vw,56px) 56px}
+.home nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.home nav a{display:block;overflow:hidden;border-radius:10px;background:#54205a;color:#fff;text-decoration:none;transition:transform .2s}
+.home nav a:hover{transform:translateY(-4px)}
+.home nav img{display:block;width:100%;height:auto;aspect-ratio:1/.82;object-fit:cover}
+.home nav span{display:block;padding:12px 14px 14px}
+.home nav b{display:block;font:800 23px/1.2 'Baloo 2','Trebuchet MS',sans-serif}
+.home nav em{display:block;font:600 17px/1.9 'Noto Nastaliq Urdu',serif;color:#d3ea86}
+.home nav small{font-size:16px;line-height:1.4}
+.home p{margin-top:24px}.home p a,.back{font-weight:600;color:var(--brand)}
+@media(max-width:900px){.home nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:601px) and (max-width:900px){.home nav a:last-child{grid-column:span 3;display:grid;grid-template-columns:2fr 1fr;align-items:center}.home nav a:last-child img{aspect-ratio:3/1}}
+.pick button:first-child{position:sticky;inset-inline-start:0;z-index:1;background:var(--bg);flex-basis:88px}
+@media(max-width:600px){.home nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.back{justify-self:center}
+.f1{margin:0;color:var(--soft)}
+body{padding-bottom:76px}
+#quick{display:none;position:fixed;inset:auto 0 0;z-index:7;background:var(--bg);border-top:1px solid var(--line)}
+#quick a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;font-size:15px;font-weight:600;line-height:1.4;text-decoration:none;color:var(--brand)}
+#quick svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){#quick:not([hidden]){display:flex}.who figure{display:none}.who{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:761px){body:not(.has){padding-bottom:0}}
+#none{max-width:1120px;margin:auto;padding:0 clamp(20px,5vw,56px) 64px}
+#bar{position:fixed;inset:auto 0 0;z-index:7;background:#260d2a;color:#fff;border-top:3px solid #8fc020}
+#bar div{max-width:1120px;margin:auto;padding:10px clamp(20px,5vw,56px);display:flex;gap:16px;align-items:center;justify-content:space-between;font-size:19px;font-weight:600}
+dialog{width:min(560px,calc(100% - 24px));max-height:90vh;overflow:auto;padding:22px;border:0;border-radius:10px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#1a061ecc}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dh button{min-width:44px;min-height:44px;border:0;border-radius:8px;background:var(--tint);color:var(--ink);cursor:pointer;padding:0 14px;font-weight:600}
+dialog ul{list-style:none;padding:0;margin:12px 0}
+dialog li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+dialog li small{display:block;color:var(--soft);font-size:15px}
+li .q{display:flex}
+dialog .sum{display:flex;justify-content:space-between;font-size:24px;font-weight:600}
+dialog .two2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+dialog .acts .lime{flex:1 1 100%;font-size:19px}
+@media(max-width:480px){dialog li{grid-template-columns:minmax(0,1fr) auto}dialog li>b{grid-row:2;grid-column:1}}
+.terms{background:var(--tint)}
+.terms .in{padding-block:28px}.terms summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;list-style:none}.terms summary::-webkit-details-marker{display:none}.terms summary span{font-weight:600;color:var(--brand);text-decoration:underline}.terms [open] summary span{display:none}
+.terms ul{margin:18px 0 0;padding-inline-start:20px;columns:2 320px;column-gap:56px}
+.terms li{break-inside:avoid;margin-bottom:12px}
+/* Urdu */
+[lang=ur] body{font-family:'Noto Nastaliq Urdu','Source Sans 3',serif;line-height:2.1}
+[lang=ur] :is(h1,h2,h3,.btn,.item b,.home nav b,.item small,.pick button,input,.top a:first-child){font-family:'Noto Nastaliq Urdu','Baloo 2',serif;line-height:2}
+[lang=ur] .item small,[lang=ur] .row .pack,[lang=ur] .home nav small,[lang=ur] .how li,[lang=ur] dialog li small{line-height:2}
+[lang=ur] .say h1{font-size:clamp(38px,5vw,56px)}
+[lang=ur] .home nav em,[lang=ur] .say .ur,[lang=ur] .crop header .u{display:none}
+[lang=ur] .pic .tall,[lang=ur] .crop header svg{transform:scaleX(-1)}
+[lang=ur] .pic .tall{left:auto;right:-1px}
+[lang=ur] .say{padding:32px max(28px,calc((100vw - 1120px)/2 + 56px)) 32px 0}
+[lang=ur] .top a:first-child{margin-right:0;margin-left:auto}
+@media(max-width:640px){[lang=ur] .say{padding:4px 20px 36px}}
+dialog .acts{position:sticky;bottom:-22px;margin:12px 0 -22px;padding:10px 0 20px;background:var(--bg)}
+[lang=ur] dialog p{line-height:1.9}
+bdi{white-space:nowrap;font-family:'Source Sans 3',sans-serif}
+</style>
+<section id="prices"><div class="in">
+<div class="tools"><div><h2>Which seeds do you need?</h2><p>Tap a picture to see the prices.</p></div>
+<label for="find"><span>Or type a seed name</span><input id="find" type="search"></label></div></div></section>
+<div class="home" id="home"><nav id="tiles" aria-label="Crops"></nav><p><a href="#all">See the full price list 2026-27</a></p></div>
+<div class="pick" id="strip"><div id="pick" role="group" aria-label="Choose a crop"></div></div>
+<div id="list"></div>
+<p id="none" hidden>No seed matches that search. Try a crop name, or ask us on WhatsApp.</p>
+<nav id="quick" aria-label="Quick links"><a href="#prices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9M12 12C12 7 8 5 4 5c0 5 3 7 8 7ZM12 14c0-4 3-6 8-6 0 4-3 6-8 6Z"/></svg><span>Prices</span></a><a href="https://wa.me/923331690903" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.4-4A8 8 0 1 1 8.500 19ZM9 11h6M9 14h4"/></svg><span>WhatsApp</span></a><a href="#people"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3Z"/></svg><span>Call</span></a></nav>
+<div id="bar" hidden><div><span id="count"></span><button class="btn lime" id="review" type="button">Review order</button></div></div>
+<dialog id="order" aria-labelledby="otitle"><div class="dh"><h2 id="otitle">Your order</h2><button id="close" type="button">Close</button></div><ul id="lines"></ul>
+<div class="sum"><span>Total</span><bdi id="total"></bdi></div>
+<div class="two2"><label for="oname"><span>Your name</span><input id="oname" autocomplete="name"></label><label for="ocity"><span>City or village</span><input id="ocity" autocomplete="address-level2"></label></div>
+<p>You pay nothing here. Our sales officer confirms stock, price and delivery on WhatsApp.</p>
+<div class="acts"><a class="btn lime" id="send" target="_blank" rel="noopener" href="https://wa.me/923331690903">Send on WhatsApp</a><button class="btn edge" id="copy" type="button">Copy order</button><button class="btn edge" id="clear" type="button">Clear order</button></div></dialog>
+<section class="terms" id="terms"><div class="in"><details id="tbox"><summary><h2>Terms and conditions</h2><span>Tap to read</span></summary><ul>
+<li>Prices follow today's dollar rate and can change with government policy or the dollar.</li>
+<li>If the dollar rises before delivery, the company absorbs 1 to 2 percent. A larger rise may be added to the price.</li>
+<li>Seed that has been sold cannot be returned, so please buy according to your own sales.</li>
+<li>The germination guarantee is for company dealers. Test germination within 10 days of delivery and tell us the result. After that the company is not responsible.</li>
+<li>Store seed as the company advises, away from pesticides and fertiliser. Heat from fertiliser harms germination.</li>
+<li>To confirm payments or account details, call Muhammad Muzammil on 0314-8144848.</li>
+</ul></details></div></section>
+
+<style>
+.people{scroll-margin-top:56px;background:var(--band);color:#fff}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:40px 56px}
+.who{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:0 20px;align-items:start}
+.who h2{font-size:28px}.talk{margin-bottom:28px}
+.who .role{color:#d3ea86}
+.who .num{direction:ltr;width:max-content;display:block;font-size:30px;font-weight:600;margin-top:10px;text-decoration:none;white-space:nowrap}
+.who .num:hover{color:#d3ea86}
+.who figure{margin:0;text-align:center;font-size:14px;line-height:1.3}
+.who img{display:block;width:112px;height:112px;background:#fff;border-radius:6px;padding:4px;margin-bottom:6px}
+.who .acts{grid-column:1/-1;margin-top:18px}
+</style>
+<section class="people" id="people"><div class="in"><h2 class="talk">Talk to us</h2><div class="two">
+<div class="who"><div><h2>Muhammad Jahanzeb</h2><p class="role">CEO</p><a class="num" href="tel:+923339012853">0333-9012853</a></div>
+<figure><img src="qr-jahanzeb.svg" alt="QR code with Muhammad Jahanzeb's contact details">Scan to save</figure>
+<div class="acts"><a class="btn lime" href="tel:+923339012853">Call</a><button class="btn edge" type="button" data-save="0">Save contact</button></div></div>
+<div class="who"><div><h2>Muhammad Muzammil</h2><p class="role">General Manager</p><a class="num" href="tel:+923148144848">0314-8144848</a></div>
+<figure><img src="qr-muzammil.svg" alt="QR code with Muhammad Muzammil's contact details">Scan to save</figure>
+<div class="acts"><a class="btn lime" href="tel:+923148144848">Call</a><button class="btn edge" type="button" data-save="1">Save contact</button></div></div>
+</div></div></section>
+
+<style>
+.reach{background:#8fc020;color:#260d2a}
+.reach .two{align-items:start}
+.reach address{font-style:normal;font-size:20px;margin:14px 0 20px}
+.reach .dark{background:#54205a;color:#fff}.reach .dark:hover{background:#6a2468}
+.reach dl{margin:0}
+.reach dt{font-size:15px}
+.reach dd{margin:0 0 16px;font-size:20px;font-weight:600;overflow-wrap:anywhere}
+.reach dd a:hover{text-decoration-thickness:3px}
+</style>
+<section class="reach"><div class="in two">
+<div><h2>Visit us</h2><address>Khattak Seeds Company Pvt. Ltd.<br>Main G.T. Road, Near Risal Garh Masjid,<br>Akora Khattak, Nowshera, KPK, Pakistan</address>
+<a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=Khattak+Seeds+Main+GT+Road+Akora+Khattak+Nowshera" target="_blank" rel="noopener">Open in Google Maps</a></div>
+<dl><dt>WhatsApp, sales officer</dt><dd><a href="https://wa.me/923331690903" target="_blank" rel="noopener">0333-1690903</a></dd>
+<dt>Email</dt><dd><a href="mailto:khattakseeds@yahoo.com">khattakseeds@yahoo.com</a></dd>
+<dt>Facebook</dt><dd>Khattak Seeds Company PVT LTD</dd></dl>
+</div></section>
+
+<style>
+footer{background:var(--band);color:#fff}
+footer .in{padding-block:28px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+#note{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#260d2a;color:#fff;border:1px solid #8fc020;border-radius:8px;padding:12px 18px;width:max-content;max-width:calc(100% - 32px)}
+</style>
+<footer><div class="in"><span>Khattak Seeds Company Pvt. Ltd.</span><span>Sowing Quality, Growing Trust</span></div></footer>
+<div id="note" role="status" hidden></div>
+
+<script>
+{
+// Prices from the 2026-27 rate list: [name, note, pack, price in Rs, Urdu name, Urdu note]
+const wm='سفید ہائی بریڈ',lm='لمبا',hy='ہائی بریڈ',rd='گول ہائی بریڈ',ds='دیسی';
+const crops=[
+['melon','Melon','خربوزہ',[
+['Honey Beauty F1','White hybrid','100 g',9000,'ہنی بیوٹی F1',wm],['Khushhal F1','White hybrid','100 g',9000,'خوشحال F1',wm],['White Hero F1','White hybrid','50 g',4500,'وائٹ ہیرو F1',wm],
+['Golden Star F1','Yellow hybrid, Japan','25 g',5000,'گولڈن سٹار F1','پیلا ہائی بریڈ، جاپان'],['Marjan F1','Long, Tractor','50 g',9000,'مرجان F1','لمبا، ٹریکٹر'],['Khushhal F1 (Pump)','Long','50 g',9000,'خوشحال F1 (Pump)',lm],
+['Raja F1','Long, Elephant','1,000 seeds',9000,'راجہ F1','لمبا، ہاتھی'],['0316-F1','Long, Motorcycle','50 g',10000,'0316-F1','لمبا، موٹر سائیکل']]],
+['watermelon','Watermelon','تربوزہ',[
+['Black Queen F1','Round hybrid','100 g',6500,'بلیک کوئین F1',rd],['Black King F1','Long hybrid','100 g',6500,'بلیک کنگ F1','لمبا ہائی بریڈ'],['Black Star F1','Round hybrid, No. 4','50 g',3500,'بلیک سٹار F1','گول ہائی بریڈ، نمبر 4'],
+['Star-1 F1','Anarkali hybrid','100 g',3500,'سٹار 1 F1','انارکلی ہائی بریڈ'],['Tiger Baby F1','','50 g',3500,'ٹائیگر بے بی F1',''],['Khushhal King F1','Round hybrid','100 g',6500,'خوشحال کنگ F1',rd],['Tajak F1','Hybrid','50 g',3000,'تاجک F1',hy]]],
+['tomato','Tomato','ٹماٹر',[
+['T-60-F1','No. 26, IND','10 g',8000,'T-60-F1','نمبر 26، IND'],['T-77-F1','Vine hybrid, IND','1,000 seeds',3000,'T-77-F1','بیل ہائی بریڈ، IND'],['T-1068-F1','Hybrid','10 g',7000,'T-1068-F1',hy],['T-1068-F1','Hybrid','5,000 seeds',10500,'T-1068-F1',hy],
+['T-022-F1','VIP hybrid','10 g',6000,'T-022-F1','VIP ہائی بریڈ'],['T-1516-F1','','5,000 seeds',10500,'T-1516-F1',''],['Kaptan F1','Hybrid','5,000 seeds',8000,'کپتان F1',hy],['Red King F1','No. 24','10 g',8500,'ریڈ کنگ F1','نمبر 24'],['T-028-F1','Hybrid, IN','10 g',5000,'T-028-F1','ہائی بریڈ، IN']]],
+['chilli','Chilli','مرچ',[
+['Hot King F1','Long, No. 5, Motorcycle','10 g',2000,'ہاٹ کنگ F1','لمبا، نمبر 5، موٹر سائیکل'],['Khyber F1','Desi, No. 36','10 g',3000,'خیبر F1','دیسی، نمبر 36'],['China Hero','Desi, No. 11','10 g',3000,'چائنا ہیرو','دیسی، نمبر 11'],['Kashmir F1','Desi, IND','10 g',3000,'کشمیر F1','دیسی، IND']]],
+['capsicum','Capsicum','شملہ مرچ',[['Anmol F1','Shimla No. 1','10 g',5000,'انمول F1','شملہ نمبر 1'],['Zeena F1','Shimla No. 2, No. 17','10 g',4500,'زینا F1','شملہ نمبر 2، نمبر 17']]],
+['cucumber','Cucumber','کھیرا',[['Younas F1','Hybrid','50 g',9000,'یونس F1',hy],['Younas F1','Hybrid','1,000 seeds',5000,'یونس F1',hy],['Kareem F1','Hybrid','50 g',9000,'کریم F1',hy],['Kareem F1','Hybrid','1,000 seeds',5000,'کریم F1',hy]]],
+['bitter-gourd','Bitter gourd','کریلا',[['Rani F1','','50 g',3000,'رانی F1','']]],
+['marrow','Marrow','مارو',[['Green Beauty F1','Round hybrid, Agroline','100 g',3000,'گرین بیوٹی F1','گول ہائی بریڈ، ایگرولائن'],['Green Star New','Round','100 g',3500,'گرین سٹار نیو','گول'],['Mehran F1','Long','100 g',2800,'مہران F1',lm]]],
+['onion','Onion','پیاز',[['Sun Star F1','Tin, Green Stone USA','100 g',7500,'سن سٹار F1','ڈبہ، گرین سٹون USA'],['Sun Star Selection','No. 18','250 g',10000,'سن سٹار سلیکشن','نمبر 18'],['Swat-1','','1 kg',9000,'سوات 1','']]],
+['cauliflower','Cauliflower','گوبھی',[
+['Khushhal F1, 65','','50 g',9000,'خوشحال F1, 65',''],['Khushhal F1, 65','','10 g',1800,'خوشحال F1, 65',''],['Jalal F1','','50 g',9000,'جلال F1',''],['Khushhal F1, 80','','50 g',9000,'خوشحال F1, 80',''],['Mehran F1','','50 g',9000,'مہران F1',''],['Zalma F1','','50 g',9000,'زلمہ F1','']]]];
+const U={'Khattak Seeds':'خٹک سیڈز','Prices':'قیمتیں','Terms':'شرائط','Contact':'رابطہ','Quality Seeds, Better Future':'معیاری بیج، بہتر مستقبل','Vegetable seed importer and exporter':'سبزیوں کے بیج کے امپورٹر اینڈ ایکسپورٹر','See prices':'قیمتیں دیکھیں','WhatsApp us':'واٹس ایپ کریں',
+'Tap your crop':'اپنی فصل دبائیں','Add the seeds you want':'جو بیج چاہیے شامل کریں','Send your order on WhatsApp':'آرڈر واٹس ایپ پر بھیجیں',
+'Vegetable':'سبزیوں','seeds and prices':'کے بیج اور قیمتیں','Akora Khattak, Nowshera':'اکوڑہ خٹک، نوشہرہ','Which seeds do you need?':'آپ کو کون سا بیج چاہیے؟','Tap a picture to see the prices.':'قیمت دیکھنے کے لیے تصویر دبائیں۔','Or type a seed name':'یا بیج کا نام لکھیں','See the full price list 2026-27':'مکمل قیمت لسٹ 2026-27 دیکھیں','All crops':'تمام فصلیں','See all crops':'تمام فصلیں دیکھیں','Tap to read':'پڑھنے کے لیے دبائیں','WhatsApp':'واٹس ایپ','Talk to us':'ہم سے بات کریں','F1 means hybrid seed. Prices are in rupees for one pack.':'F1 کا مطلب ہائی بریڈ بیج ہے۔ قیمت ایک پیکٹ کی ہے۔',
+'Price list 2026-27':'قیمت فروخت 2026-27','Prices are in Pakistani rupees, per pack.':'قیمت فی پیکٹ پاکستانی روپے میں ہے۔','Search a variety or crop':'ورائٹی یا فصل تلاش کریں','No seed matches that search. Try a crop name, or ask us on WhatsApp.':'کوئی بیج نہیں ملا۔ فصل کا نام لکھیں یا واٹس ایپ پر پوچھیں۔',
+'Review order':'آرڈر دیکھیں','Your order':'آپ کا آرڈر','Close':'بند کریں','Total':'کل رقم','Your name':'آپ کا نام','City or village':'شہر یا گاؤں','You pay nothing here. Our sales officer confirms stock, price and delivery on WhatsApp.':'یہاں کوئی ادائیگی نہیں ہوتی۔ سیل آفیسر واٹس ایپ پر سٹاک، قیمت اور ڈیلیوری کی تصدیق کرے گا۔','Send on WhatsApp':'واٹس ایپ پر بھیجیں','Copy order':'آرڈر کاپی کریں','Clear order':'آرڈر ختم کریں',
+'Terms and conditions':'شرائط و ضوابط',"Prices follow today's dollar rate and can change with government policy or the dollar.":'قیمتیں آج کے ڈالر ریٹ کے حساب سے ہیں اور حکومتی پالیسی یا ڈالر کے ساتھ بدل سکتی ہیں۔','If the dollar rises before delivery, the company absorbs 1 to 2 percent. A larger rise may be added to the price.':'ڈیلیوری سے پہلے ڈالر بڑھنے پر کمپنی 1 سے 2 فیصد خود برداشت کرے گی۔ اس سے زیادہ فرق قیمت میں شامل ہو سکتا ہے۔','Seed that has been sold cannot be returned, so please buy according to your own sales.':'فروخت شدہ مال ناقابل واپسی ہے، اس لیے خریداری اپنی فروخت کے مطابق کریں۔','The germination guarantee is for company dealers. Test germination within 10 days of delivery and tell us the result. After that the company is not responsible.':'اگاؤ کی گارنٹی کمپنی ڈیلرز کے لیے ہے۔ ڈیلیوری کے 10 یوم کے اندر جرمینیشن چیک کر کے اطلاع دیں۔ اس کے بعد کمپنی ذمہ دار نہ ہوگی۔','Store seed as the company advises, away from pesticides and fertiliser. Heat from fertiliser harms germination.':'بیج کو کمپنی کی ہدایات کے مطابق زرعی ادویات اور کھاد سے الگ رکھیں۔ کھاد کی گرمائش سے اگاؤ متاثر ہوتا ہے۔','To confirm payments or account details, call Muhammad Muzammil on 0314-8144848.':'رقوم اور اکاؤنٹ کی تصدیق کے لیے محمد مزمل کو 0314-8144848 پر فون کریں۔',
+'Muhammad Jahanzeb':'محمد جہانزیب','Muhammad Muzammil':'محمد مزمل','CEO':'سی ای او','General Manager':'جنرل منیجر','Scan to save':'سکین کر کے محفوظ کریں','Call':'کال کریں','Save contact':'نمبر محفوظ کریں','Visit us':'ہمارا پتہ','Khattak Seeds Company Pvt. Ltd.':'خٹک سیڈز کمپنی پرائیویٹ لمیٹڈ','Main G.T. Road, Near Risal Garh Masjid,':'مین جی ٹی روڈ، نزد رسال گڑھ مسجد،','Akora Khattak, Nowshera, KPK, Pakistan':'اکوڑہ خٹک، ضلع نوشہرہ، کے پی کے','Open in Google Maps':'گوگل میپ پر دیکھیں','WhatsApp, sales officer':'واٹس ایپ، سیل آفیسر','Email':'ای میل','Facebook':'فیس بک','Sowing Quality, Growing Trust':'معیار بوئیں، اعتماد اگائیں',
+'Add':'شامل کریں','Copied':'کاپی ہو گیا','Could not copy':'کاپی نہیں ہوا'};
+const $=i=>document.getElementById(i),R=n=>n.toLocaleString('en-US'),wa='https://wa.me/923331690903?text=';
+let ur=false,sel='home',cart={};
+const iso=s=>s.replace(/[0-9A-Z][0-9A-Za-z]*(?:-[0-9A-Za-z]+)+/g,'\u2066$&\u2069'),t=s=>ur?iso(U[s]||s):s,rs=n=>`<bdi>Rs ${R(n)}</bdi>`,
+pk=p=>ur?p.replace(/(\S+) (g|kg|seeds)/,(m,n,x)=>n+' '+({g:'گرام',kg:'کلو گرام',seeds:'سیڈز'})[x]):p;
+const all={};crops.forEach(c=>c[3].forEach((v,i)=>all[c[0]+'-'+i]={c,v}));
+try{const s=JSON.parse(localStorage.getItem('khattak-order')||'{}');for(const k in s.cart)if(all[k]&&s.cart[k]>0)cart[k]=s.cart[k];$('oname').value=s.name||'';$('ocity').value=s.city||'';ur=!!s.ur}catch(e){}
+// fixed page text, swapped in place when the language changes
+const words=[],tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(tw.nextNode()){const n=tw.currentNode,s=n.data.trim();if(U[s]&&!n.parentElement.closest('script,style'))words.push([n,s])}
+const text=()=>{let sum=0;const l=Object.keys(cart).map(k=>{const {c,v}=all[k];sum+=v[3]*cart[k];return `${cart[k]} x ${c[1]}, ${v[0]}${v[1]?' ('+v[1]+')':''}, ${v[2]}: Rs ${R(v[3]*cart[k])}`}),w=[$('oname').value.trim(),$('ocity').value.trim()].filter(Boolean).join(', ');return 'Assalam o Alaikum. I want to order:\n'+l.join('\n')+'\nTotal: Rs '+R(sum)+(w?'\nFrom: '+w:'')};
+const step=(k,add)=>{const q=cart[k]||0,n=all[k].v[0]+', '+all[k].v[2];return q||!add?`<button type="button" data-k="${k}" data-d="-1" aria-label="Remove one ${n}">−</button><output>${q}</output><button type="button" data-k="${k}" data-d="1" aria-label="Add one ${n}">+</button>`:`<button type="button" class="add" data-k="${k}" data-d="1" aria-label="${t('Add')} ${n}">${t('Add')}</button>`};
+function build(){
+  document.documentElement.lang=ur?'ur':'en';document.documentElement.dir=ur?'rtl':'ltr';
+  words.forEach(([n,s])=>n.data=t(s));$('lang').textContent=ur?'English':'اردو';$('lang').lang=ur?'en':'ur';
+  $('find').placeholder=ur?iso('خوشحال، ٹماٹر، T-1068'):'Khushhal, tomato, T-1068';
+  $('pick').innerHTML=`<button type="button" data-c="home"><i><svg viewBox="0 0 24 24" width="28" fill="currentColor" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></i>${t('All crops')}</button>`+crops.map(c=>`<button type="button" data-c="${c[0]}"><i style="background-image:url(${c[0]}.jpg)"></i>${ur?c[2]:c[1]}</button>`).join('');
+  const low=c=>rs(Math.min(...c[3].map(v=>v[3]))),nm=c=>ur?c[2]:c[1];
+  $('tiles').innerHTML=crops.map((c,i)=>`<a style="--n:${i}" href="#${c[0]}"><img src="${c[0]}.jpg" alt="" width="800" height="600"><span><b>${nm(c)}</b><em lang="ur">${c[2]}</em><small>${ur?low(c)+' سے':'From '+low(c)}</small></span></a>`).join('');
+  // packs of the same variety share one card
+  $('list').innerHTML=crops.map(c=>{const g=[];c[3].forEach((v,i)=>{const p=g.find(x=>x[0][0][0]===v[0]&&x[0][0][1]===v[1]);p?p.push([v,i]):g.push([[v,i]])});
+    return `<article class="crop" data-c="${c[0]}"><header><img src="${c[0]}.jpg" alt="Fresh ${c[1].toLowerCase()}" width="800" height="600"><svg viewBox="460 0 240 600" aria-hidden="true"><use href="#wave"/></svg><div><h3>${nm(c)}</h3><span class="u" lang="ur">${c[2]}</span></div></header><div class="cards">${g.map(p=>{const v=p[0][0];return `<div class="item" data-s="${(c[1]+' '+c[2]+' '+v.join(' ')).toLowerCase()}"><b>${ur?iso(v[4]):v[0]}</b><small>${ur?v[5]:v[1]}</small>${p.map(([w,i])=>`<div class="row" id="i-${c[0]}-${i}"><div><span class="pack">${pk(w[2])}</span><span class="rs">${rs(w[3])}</span></div><div class="step"></div></div>`).join('')}</div>`}).join('')}</div></article>`}).join('')+`<p class="f1">${t('F1 means hybrid seed. Prices are in rupees for one pack.')}</p><a class="back btn edge" href="#prices">${t('See all crops')}</a>`;
+  show();draw();
+}
+function show(){const w=$('find').value.toLowerCase().split(/\s+/).filter(Boolean),home=!w.length&&sel==='home';let any=false;
+  document.querySelectorAll('.crop').forEach(c=>{let n=0;c.querySelectorAll('.item').forEach(i=>{const ok=w.length?w.every(x=>i.dataset.s.includes(x)):sel==='all'||sel===c.dataset.c;i.style.display=ok?'':'none';n+=ok});c.style.display=n?'':'none';any=any||n>0});
+  $('home').hidden=!home;$('list').hidden=$('strip').hidden=home;$('none').hidden=any||home;
+  document.querySelectorAll('#pick button').forEach(b=>{const on=b.dataset.c===sel&&!w.length;b.setAttribute('aria-pressed',on);if(on&&!home)b.parentElement.scrollTo({left:b.offsetLeft-b.parentElement.clientWidth/2+40})})}
+function draw(){
+  for(const k in all){const e=$('i-'+k);e.lastElementChild.innerHTML=step(k,true);}document.querySelectorAll('.item').forEach(e=>e.classList.toggle('on',!!e.querySelector('output')))
+  const ks=Object.keys(cart),n=ks.reduce((s,k)=>s+cart[k],0),sum=ks.reduce((s,k)=>s+cart[k]*all[k].v[3],0);
+  $('bar').hidden=!n;$('quick').hidden=!!n;document.body.classList.toggle('has',!!n);$('count').innerHTML=(ur?n+' پیکٹ، ':n+(n===1?' pack, ':' packs, '))+rs(sum);$('total').textContent='Rs '+R(sum);
+  $('lines').innerHTML=ks.map(k=>{const {c,v}=all[k];return `<li><span>${ur?iso(v[4]):v[0]}<small>${ur?c[2]:c[1]}، ${pk(v[2])}</small></span><span class="q">${step(k)}</span><b>${rs(v[3]*cart[k])}</b></li>`}).join('').replace(/،/g,ur?'،':',');
+  if(!n&&$('order').open)$('order').close();save()}
+function save(){$('send').href=wa+encodeURIComponent(text());try{localStorage.setItem('khattak-order',JSON.stringify({cart,name:$('oname').value,city:$('ocity').value,ur}))}catch(e){}}
+const tap=e=>{const b=e.target.closest('[data-d]');if(!b)return;const k=b.dataset.k,d=+b.dataset.d,box=e.currentTarget;cart[k]=(cart[k]||0)+d;if(cart[k]<1)delete cart[k];draw();[$('count'),$('total')].forEach(x=>{x.classList.remove('bump');void x.offsetWidth;x.classList.add('bump')});(box.querySelector(`[data-k="${k}"][data-d="${d}"]`)||box.querySelector(`[data-k="${k}"]`)||$('close')).focus({preventScroll:true})};
+$('list').addEventListener('click',tap);$('lines').addEventListener('click',tap);
+// one crop at a time; the phone's Back button returns to all crops
+const go=()=>{const h=location.hash.slice(1);if(h==='terms')$('tbox').open=true;const v=h==='all'||crops.some(c=>c[0]===h)?h:h==='prices'||!h?'home':null;if(!v)return;const moved=v!==sel||$('find').value;sel=v;$('find').value='';show();document.querySelectorAll('.crop').forEach(c=>{c.classList.remove('seen');if(c.dataset.c===v){void c.offsetWidth;c.classList.add('seen')}});if(moved&&h)(v==='home'?$('prices'):$('strip')).scrollIntoView()};
+addEventListener('hashchange',go);
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const h=b.dataset.c==='home'?'prices':b.dataset.c;if(location.hash==='#'+h)go();else location.hash=h});
+$('find').addEventListener('input',show);
+$('lang').onclick=()=>{ur=!ur;build();word()};
+$('review').onclick=()=>$('order').showModal();$('close').onclick=()=>$('order').close();
+$('clear').onclick=()=>{cart={};draw()};
+$('oname').oninput=$('ocity').oninput=save;
+$('copy').onclick=async()=>{let m='Copied';try{await navigator.clipboard.writeText(text())}catch(e){m='Could not copy'}$('copy').textContent=t(m);setTimeout(()=>{$('copy').textContent=t('Copy order')},2500)};
+build();
+go();
+// changing crop name in the headline
+const rot=$('rot'),still=matchMedia('(prefers-reduced-motion: reduce)');let at=2,turns=0;
+function word(){const c=crops[at],b=rot.querySelector('b');rot.querySelector('img').src=c[0]+'.jpg';
+  // Urdu letters join, so an Urdu word moves as one piece
+  b.innerHTML=(ur?[c[2]]:[...c[1]]).map((x,i)=>`<i style="--n:${i}">${x}</i>`).join('');
+  rot.classList.remove('bye','go');void rot.offsetWidth;rot.classList.add('go')}
+crops.forEach(c=>{new Image().src=c[0]+'.jpg'});
+word();
+setInterval(()=>{if(still.matches||document.hidden||turns>=40||rot.getBoundingClientRect().bottom<0)return;turns++;rot.classList.add('bye');setTimeout(()=>{at=(at+1)%crops.length;word()},230)},2600);
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');seen.unobserve(e.target)}}));
+document.querySelectorAll('h2').forEach(e=>seen.observe(e));seen.observe($('tiles'));
+const people=[['Muhammad','Jahanzeb','CEO','+923339012853'],['Muhammad','Muzammil','General Manager','+923148144848']];
+const card=([f,l,r,t])=>['BEGIN:VCARD','VERSION:3.0',`N:${l};${f};;;`,`FN:${f} ${l}`,'ORG:Khattak Seeds Company Pvt. Ltd.',`TITLE:${r}`,`TEL;TYPE=CELL:${t}`,'EMAIL:khattakseeds@yahoo.com','ADR;TYPE=WORK:;;Main G.T. Road\\, Near Risal Garh Masjid;Akora Khattak\\, Nowshera;KPK;;Pakistan','END:VCARD',''].join('\r\n');
+const note=$('note');let timer;
+const say=t=>{note.textContent=t;note.hidden=false;clearTimeout(timer);timer=setTimeout(()=>note.hidden=true,5000)};
+const hosted=!!(window.claude&&window.claude.use);let dl=null;
+if(hosted)window.claude.use('downloads').then(d=>dl=d).catch(()=>{});
+document.querySelectorAll('[data-save]').forEach(b=>b.addEventListener('click',async()=>{
+  const p=people[b.dataset.save],data=card(p),filename=`${p[0]} ${p[1]}.vcf`;
+  if(dl){try{await dl.save({filename,data});say('Open the downloaded file to add the contact.')}catch(e){say('Not saved. You can scan the QR code instead.')}return}
+  if(!hosted){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/vcard'}));a.download=filename;a.click();return}
+  try{await navigator.clipboard.writeText(`${p[0]} ${p[1]}, Khattak Seeds, ${p[3]}`);say('Name and number copied. Paste them into your contacts.')}catch(e){say('Scan the QR code to save this contact.')}
+}));
+}
+</script>
+</body>
+</html>
